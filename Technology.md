@@ -1,1 +1,1 @@
-Technology page information
+AWS account - http://dgl409.aarora.imgd.ca/ 
