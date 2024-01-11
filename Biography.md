@@ -107,4 +107,11 @@ Hired!
 - Clearly describe the good experience.
 Hired!
 
+#### Renu Gopinatha Pillai
+- Confidence was good at starting, but I felt like getting nervous in the end.
+- The explanation about the skills she has was clear and descriptive. What she can give to the project is clearly explained.
+- She acknowledged her weaknesses, and she ready to learn new things.
+- A descriptive explanation of her skills and how she can add them to a single project.
+- Well explained and well organized.
+ Hired!
 
