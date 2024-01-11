@@ -114,4 +114,10 @@ Hired!
 - A descriptive explanation of her skills and how she can add them to a single project.
 - Well explained and well organized.
  Hired!
-
+#### Sai Srinivas Alahari
+- Confidence with clear and descriptive details.
+- The explanation of skills and knowledge with the work he has done is an excellent way to explain.
+- He knows his knowledge and clearly describes his weaknesses.
+- It is a good explanation of his skills.
+- Clear about the skills he gained these years.
+Hired!
