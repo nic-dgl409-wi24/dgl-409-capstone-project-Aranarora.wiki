@@ -10,3 +10,59 @@ Acknowledging my weakness, I strive for perfection, occasionally investing more 
 
 ## What kind of things do I love to do most?
 My motivation for working on this project is the chance to turn ideas into attractive, user-focused experiences every day. It's an exciting challenge that will force me to think outside the box and go above and beyond. I am motivated to work hard because I get to use cutting-edge technology, tackle challenging issues, and see a project through to completion to provide genuine value to people.
+
+### Critique - Initial biography exercises
+
+#### Bradley Best:
+In discussing skills, the presentation focused on having skills rather than describing experiences where that skill was developed and applied.  Claims to aptitude tend to be less believable, so it's better to focus on times/places where skills were demonstrated.  The presentation itself was hurried and hard to follow -- speech was quite fast which made it hard to understand.  It would be better to make more use of the available time and slow down.
+
+#### Priya Menezes
+I like the fact that you use body language and hand movements while explaining your content. It makes content somehow engaging.  you had a very clam tone to your discussion. However you used the word “enough” but for us that isn’t definitive. And also that “you already know” is something that not all of us will already know. It was an assumption made which you might not want to make really. You did cover your skills and expertise really well.  Content started with good organization but then it became too general. I think you discussion was honest and you did well for the first time
+
+HIRED!
+
+#### Janelle Chandass
+Aran spoke about skills and I understood clearly what those were, in terms of him being both a front-end and back-end developer. He also described his skills using the word enough, try using a term like strong or proficient to describe skills. You also said you showed experience, but indicate where this is shown, was it a link in profile or in cv? I think you could have mentioned skills like teamwork and an example of a project you worked on, as well as some personal aspect about you. Slowing down would be very helpful with clarity of delivery.
+
+#### Josmi Jose
+Aran Arora – Yes hired
+
+Was their response organized?  Yes, he is organized and more detailed.
+Could you understand what they were saying? Yes, he can connect with backend and front end developer because he has a good knowledge in both.
+Did they provide sufficient details regarding their skills and knowledge? He provided information about skills with the different tools.
+What was missing from their response? He will dive into deep concepts which miss timeline.
+Were they honest about weaknesses? Yes, he is honest with his weakness
+
+#### Sai Srinivas Alahari
+Organized but need specific details.
+Able to understand what they are saying but not much clearly.
+Provided details about skillset deeply.
+Missing piece - a strong , convincing point that differentiates from the others.
+Honest in weakness.
+Got the job.
+
+#### Renu Gopinatha Pillai
+Yes, he can be hired. He is confident and explained the skills, weaknesses. It was organized and understandable but used repetitive words.
+
+- Front-end experience.
+
+- Also mentioned that he can do the back end and have skills in it.
+
+- Tools and programming language specified.
+
+- He already proved skill to us, but the interviewer doesn’t know about that. So, it’s better to explain something about the project.
+
+- Explained the weakness.
+
+- He is confident.
+
+#### Meet Patel
+
+- Communication skill problem.
+- Uncertainty about understanding job requirements and roles.
+- He has to explain how he can work with a team and how he can be a better team player.
+- Has to be adaptive to new technologies.
+- Improve your presentation skills.
+- If you are presenting something in front of 6-7 people, make sure you are not talking to just one person; keep eye contact with everyone.
+- He forgot to describe his strengths.
+- Good performance to show particular skills you have.
