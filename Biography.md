@@ -66,3 +66,45 @@ Yes, he can be hired. He is confident and explained the skills, weaknesses. It w
 - If you are presenting something in front of 6-7 people, make sure you are not talking to just one person; keep eye contact with everyone.
 - He forgot to describe his strengths.
 - Good performance to show particular skills you have.
+
+### My critique of other student’s biography
+
+#### Josmi Jose
+- The excellent explanation is organized and detailed explanation.
+- The description of the weakness is apparent.
+- A good way to explain the exciting knowledge and ready to gain new knowledge as well.
+- Confident and well-managed
+- She was a little nervous, but the response was good.
+Hired!
+
+#### Meet Patel
+- Confident
+- It is a good explanation and is clearly described.
+- Miss the ending that was too quick
+- A good description of skills.
+- He clearly described their weaknesses, but one thing looks missing as a background in project management: he should have multi-tasking
+skills, which he said he lacked and needs to work on.
+- The ending can be a little descriptive.
+Hired!
+
+#### Priya Menezes
+- Confident
+- The explanation about the skills she gained in all these years was one of the good ways to explain the skills with make the base past study and experience.
+- She acknowledged the weakness, which was well described and clear.
+- A good description of skills related to her weakness.
+- You wanted to stick with designing more, which is the good part, and be open to new skills.
+Hired!
+#### Janelle Chandass
+- The excellent explanation organizes less eye contact and more reading, which you can improve, and details the skills you have clearly described.
+ 
+
+- She was confident and had a good tone and way of talking.
+ 
+
+- She needs to work on making eye contact and not clearly describing her weakness.
+ 
+
+- Clearly describe the good experience.
+Hired!
+
+
