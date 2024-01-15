@@ -1,6 +1,6 @@
 # Aran's Biography 
 
-## What do I bring to my workpl
+## What do I bring to my workplace?
 My expertise is in front-end development; I am proficient in HTML, CSS, WordPress, and a suite of design tools, including Adobe XD, IN Vision, Adobe Illustrator, and Adobe Photoshop, which have equipped me to blend design aesthetics with functional web development seamlessly. I've honed my skills in JavaScript for front-end functionality, ensuring dynamic and interactive user experiences.
 
 In addition to my front-end expertise, I bring valuable back-end experience in JAVA, PHP, and JavaScript, enabling a comprehensive understanding of full-stack development and facilitating smoother collaboration between front and back-end teams.
