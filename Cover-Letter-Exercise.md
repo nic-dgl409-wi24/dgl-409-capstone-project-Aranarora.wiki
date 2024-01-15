@@ -1,4 +1,4 @@
-Dear Hiring Manager
+# Dear Hiring Manager
 I am writing to express my interest in the Web Designer position at BMI. With a solid educational foundation in digital design and development and hands-on experience in web design, I am confident in my ability to contribute effectively to your team.
 As a front-end developer, I am proficient in HTML, CSS, WordPress, and various design tools such as Adobe XD, IN Vision, Adobe Illustrator, and Photoshop. My expertise allows me to seamlessly blend design aesthetics with functional web development, ensuring the creation of visually appealing and user-friendly websites. Additionally, my skills extend to JavaScript for front-end functionality, enabling me to deliver dynamic and interactive user experiences.
 Beyond front-end development, I possess valuable back-end experience in JAVA, PHP, and JavaScript. This comprehensive understanding of full-stack development positions me as a versatile professional capable of collaborating effectively with front- and back-end teams.
