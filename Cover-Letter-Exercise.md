@@ -7,5 +7,5 @@ My motivation stems from the daily opportunity to turn ideas into attractive, us
 I am impressed by BMI's commitment to [mention any specific values, projects, or goals], and I believe my skills align well with your vision. I am excited about the prospect of contributing to your team and leveraging my passion for web design to enhance the digital experiences you provide.
 Moreover, I recently completed my Capstone project, a website tailored to the college's accommodation needs. You can explore the project's source code on my GitHub repository [here](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora). Additionally, my online portfolio is available [here](https://dgl203.aarora.imgd.ca/portfolio-1c/).
 Thank you for considering my application. I look forward to the opportunity to discuss how my skills and enthusiasm can contribute to the success of BMI.
-Sincerely,
-Aran Arora
+- Sincerely,
+- Aran Arora
