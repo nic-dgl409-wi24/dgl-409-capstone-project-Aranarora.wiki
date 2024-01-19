@@ -3,9 +3,9 @@
 ## Bradley Best: 
 - In the first paragraph, I would swap the word "expertise" for skills.  Similarly, in the technical skills section, using the word "proficient" might detract more than it amplifies.
 
-There might be more skills and tools you could mention than you did.  Unfortunately, our industry can be keyword-centric, so you want to be sure to use as many as you can while maintaining readability.  (The project outline accomplishes some of this, but it's a little out of place here.)
+- There might be more skills and tools you could mention than you did.  Unfortunately, our industry can be keyword-centric, so you want to be sure to use as many as you can while maintaining readability.  (The project outline accomplishes some of this, but it's a little out of place here.)
 
-I'm actually not sure what this sentence means: "I am excited about the opportunity to bring my skills, enthusiasm, and commitment to staying up to date with industry trends to the Web design and Development industry."
+- I'm actually not sure what this sentence means: "I am excited about the opportunity to bring my skills, enthusiasm, and commitment to staying up to date with industry trends to the Web design and Development industry."
 
 ## Renu Gopinatha Pillai:
 - Good introduction.
