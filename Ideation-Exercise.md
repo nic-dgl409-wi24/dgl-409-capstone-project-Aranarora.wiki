@@ -1,4 +1,6 @@
 # Empathisze and Brainstorm.
+![Aisha Malik](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/2f29016f-30c9-46b1-9f3c-d8381ddd941d)
+
 ## Organize and Prioritize
 <img width="865" alt="Screenshot 2024-01-22 at 10 42 38 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/3371279b-00c6-49c3-acf1-6b484ca6c411">
 ##
