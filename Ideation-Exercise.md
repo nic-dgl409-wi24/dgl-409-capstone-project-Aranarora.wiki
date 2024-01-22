@@ -3,7 +3,7 @@
 ## Organize and Prioritize
 <img width="865" alt="Screenshot 2024-01-22 at 10 42 38 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/3371279b-00c6-49c3-acf1-6b484ca6c411">
 ## Point of View
-![Aisha Malik](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/2f29016f-30c9-46b1-9f3c-d8381ddd941d)
+<img width="865" alt="Screenshot 2024-01-22 at 10 42 38 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/0f604ce4-500f-4cf8-8bf5-51688b337871">
 
 ## Ideate
 - How might we support newcomers in understanding and adapting to the Canadian academic system more effectively?
