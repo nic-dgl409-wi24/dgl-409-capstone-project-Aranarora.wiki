@@ -1,4 +1,4 @@
-# I helped Meet find out the problem that he was interested in solving.
+# I helped Meet to find out the problem that he was interested in solving.
 <img width="1095" alt="Screenshot 2024-01-29 at 11 54 52 AM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/4b3672b9-3e26-4c09-8758-0c3b48dd6a1e">
 
 ## Identifying the Problem:
