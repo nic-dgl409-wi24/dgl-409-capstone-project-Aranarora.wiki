@@ -20,5 +20,3 @@
 ## Crafting a Clear MVP:
 
 - "Working collaboratively, we concentrated on defining the problem and formulating a creative solution. I assisted Meet in articulating his solution as a well-defined MVP. We specialize in graphical representations to enhance communication and clarity for others engaging with the proposal."
-
-### Through these collaborative efforts, Meet and I aimed to create a robust foundation for his capstone project, aligning it with the educational objectives while addressing a meaningful problem uniquely and feasibly.
