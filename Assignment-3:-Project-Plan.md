@@ -5,6 +5,12 @@
 - Front-End: WordPress, HTML, CSS, JavaScript
 - Backend: WordPress, PHP
 - Design Tools: Adobe XD, InVision, Adobe Illustrator, Adobe Photoshop
+  - Adobe XD, InVision: For Wireframes and Mockup
+  - Adobe Illustrator: Logo Design
+  - Adobe Photoshop for making picture size fixes and pixel-perfect
+- Deploy: AWS (C-pannel)
+- DtatBase: phpMyAdmin (MySQL and MariaDB)
+- Version control: GitHub
 
 ## Milestones:
 ### Milestone 1 MVP(Minimum Viable Product):
