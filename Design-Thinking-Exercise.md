@@ -11,7 +11,7 @@
 - For ValleyLife, the identified problem revolves around the need for a centralized platform tailored to the needs of international students and newcomers in the Comox Valley. The challenge lies in the scattered nature of available resources, hindering a seamless settlement process and community integration.
 
 ### Validation Process:
-- I engaged in discussions with my target users to ensure the problem was not just a perceived issue but a tangible challenge. Their experiences and perspectives confirmed the problem’s existence, aligning with our initial observations.
+- I engaged in discussions with my target users to ensure the problem was not just a perceived issue but a tangible challenge. Their experiences and perspectives confirmed the problem’s existence, aligning with initial observations.
 
 ### Data Collection - Focus Group:
 - Conducting a focus group, I observed and recorded how my users attempted to navigate the current hurdles. The non-intrusive approach centred on understanding their natural responses without introducing preconceived solutions.
