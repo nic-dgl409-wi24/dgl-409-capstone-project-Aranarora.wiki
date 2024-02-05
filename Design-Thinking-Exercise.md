@@ -57,7 +57,7 @@
 
 ### AI-Powered Personalized Guidance:
 
-- Implement AI algorithms to analyze user preferences and behavior.
+- Implement AI algorithms to analyze user preferences and behaviour.
 - Offer personalized settlement guides and resources based on individual needs.
 - Enhance user engagement through tailored content recommendations.
 ### Collaborative Virtual Events:
@@ -99,7 +99,7 @@
 
 ### Machine Learning-Powered Personalization (Outside Skill Set):
 
-- Description: Implement machine learning algorithms to personalize content recommendations based on user behavior and preferences.
+- Description: Implement machine learning algorithms to personalize content recommendations based on user behaviour and preferences.
 - Technical Implementation:
   - Collaborate with a data scientist to develop ML models.
   - Integrate ML models into the platform using a Python-based framework.
@@ -110,6 +110,6 @@
 - Description: Introduce a blockchain-based rewards system to incentivize user participation and community engagement.
 - Technical Implementation:
   - Collaborate with a blockchain developer to implement a reward token system.
-  - Use Java for integrating blockchain functionalities into the platform.
-  - Develop smart contracts using a blockchain-specific language.
+  - Use Java to integrate blockchain functionalities into the platform.
+  - Develop intelligent contracts using a blockchain-specific language.
   - Implement secure and transparent transactions within the ValleyLife ecosystem.
