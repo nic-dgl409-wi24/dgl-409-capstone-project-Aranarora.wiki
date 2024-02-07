@@ -72,29 +72,52 @@
 ### Content Management System (CMS):
 
 - WordPress
+#### Justification: 
+- WordPress is chosen for its user-friendly CMS, extensive plugin ecosystem, and community support. It allows for efficient content management and customization, aligning with the need for a dynamic and easily maintainable platform
 ### Front-End Development:
 
 - WordPress
+#### Justification: 
+- Utilizing WordPress for front-end development ensures seamless integration with the chosen CMS, providing a consistent and user-friendly experience. It simplifies the development process and allows for easy content updates.
 - HTML
 - CSS
 - JavaScript
+#### Justification: 
+Standard web technologies are employed to enhance the user interface and experience. HTML for structure, CSS for styling, and JavaScript for interactive features contribute to a responsive and visually appealing design.
+
 ### Back-End Development:
 
 - WordPress
 - PHP
+#### Justification: 
+- WordPress, with its PHP-based architecture, is the backbone for back-end development. It enables data handling, user authentication, and dynamic content generation, aligning with the project's need for a robust and scalable back-end.
 ### Design Tools:
 
 - Adobe XD
 - InVision
+#### Justification: 
+- Adobe XD and InVision are chosen for creating wireframes and mockups. These tools facilitate collaborative design processes and visually represent the platform's layout and flow, ensuring a user-friendly design.
 - Adobe Illustrator (for Logo Design)
+#### Justification: 
+- Adobe Illustrator is used for logo design, contributing to the branding and identity of ValleyLife.
 - Adobe Photoshop (for picture size fixes and pixel-perfect adjustments)
+#### Justification: 
+- Adobe Photoshop is for image adjustments, ensuring pixel-perfect visuals and addressing any sizing issues. It enhances the overall aesthetic appeal of the platform.
 ### Deployment:
 
 - AWS (C-Panel)
+#### Justification: 
+- AWS, integrated with C-Panel, offers a reliable and scalable hosting solution. It provides the necessary infrastructure for deploying and managing the ValleyLife platform, ensuring optimal performance and accessibility.
 ### Database:
 
 - phpMyAdmin
 - MySQL and MariaDB
+#### Justification: 
+-  phpMyAdmin is chosen for its user-friendly interface, allowing efficient management of the MySQL and MariaDB databases. This aligns with the need for a robust data storage and retrieval database system.
 ### Version Control:
 
+
 - GitHub
+#### Justification: 
+- GitHub is a centralized version control system that fosters collaboration and code management. It ensures transparency, facilitates team coordination, and allows for streamlined development processes.
+
