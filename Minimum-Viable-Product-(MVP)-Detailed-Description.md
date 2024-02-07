@@ -121,3 +121,33 @@ Standard web technologies are employed to enhance the user interface and experie
 #### Justification: 
 - GitHub is a centralized version control system that fosters collaboration and code management. It ensures transparency, facilitates team coordination, and allows for streamlined development processes.
 
+## Development Timeline:
+### Research and Planning:
+- Define MVP Features (Completed):
+  - January 23 - February 6, 2024
+- Create Wireframes (Completed):
+  - January 30 - February 6, 2024
+- Plan Data Model (Completed):
+  - January 30 - February 6, 2024
+
+### Front-end Development:
+- Set Up Project Structure:
+  - February 1 - February 14, 2024
+- Implement User Interface Components
+  - February 15 - February 28, 2024
+### Back-end Development:
+- Establish Server and Database Connections:
+  - March 1 - March 7, 2024
+- Develop MVP Features
+  - March 8 - March 14, 2024
+### Integration:
+- Connect Front-end with Back-end
+  - March 15 - March 28, 2024
+- Test and Debug
+  - March 15 - March 28, 2024
+### Deployment:
+- Deploy MVP
+  - March 29 - April 4, 2024
+- Ensure Scalability and Performance
+  - March 29 - April 8, 2024
+
