@@ -66,11 +66,14 @@
 
 ### Travel
 <img width="367" alt="Screenshot 2024-02-06 at 11 30 32 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/4338f989-2222-4a26-9103-583c186dbd6c">
+
 ### About
 <img width="365" alt="Screenshot 2024-02-06 at 11 30 08 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/be7cc7e6-380f-4065-b134-d97a6c6fb438">
 <img width="367" alt="Screenshot 2024-02-06 at 11 30 20 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/272d8d12-0d25-48f1-b3aa-bbcbb40e769b">
+
 ### Services
 <img width="358" alt="Screenshot 2024-02-06 at 11 30 43 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/47efd717-b0ae-41cb-8bb0-ac8234e4f7b9">
+
 ### Settlement
 <img width="356" alt="Screenshot 2024-02-06 at 11 30 57 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/82f5951b-76bf-4c6d-b49e-74f2a25996d9">
 
