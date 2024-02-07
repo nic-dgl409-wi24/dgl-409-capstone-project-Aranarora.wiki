@@ -57,6 +57,7 @@
 
 - Features like information about particular businesses
 - Extensive Social Media Integration or Features
+## Wireframes:
 ## Data Model:
 ### Entities:
 - User
