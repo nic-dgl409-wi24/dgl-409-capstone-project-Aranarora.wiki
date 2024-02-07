@@ -67,3 +67,34 @@
 - Health and Wellness Guide
 - Job search
 - Local Business
+
+## Tech Stack
+### Content Management System (CMS):
+
+- WordPress
+### Front-End Development:
+
+- WordPress
+- HTML
+- CSS
+- JavaScript
+### Back-End Development:
+
+- WordPress
+- PHP
+### Design Tools:
+
+- Adobe XD
+- InVision
+- Adobe Illustrator (for Logo Design)
+- Adobe Photoshop (for picture size fixes and pixel-perfect adjustments)
+### Deployment:
+
+- AWS (C-Panel)
+### Database:
+
+- phpMyAdmin
+- MySQL and MariaDB
+### Version Control:
+
+- GitHub
