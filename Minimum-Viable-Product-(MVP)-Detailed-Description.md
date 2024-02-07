@@ -86,7 +86,9 @@
 - Educational Resources
 - Health and Wellness Guide
 - Job search
-- Local Business
+- Local Business and services
+<img width="640" alt="Screenshot 2024-02-06 at 11 51 13 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/6204ba88-e93a-4c4d-aae3-80eab83f88de">
+
 
 ## Tech Stack
 ### Content Management System (CMS):
