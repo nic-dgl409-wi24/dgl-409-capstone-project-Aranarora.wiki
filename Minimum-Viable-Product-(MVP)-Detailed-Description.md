@@ -55,6 +55,15 @@
 
 ### Won't-Haves:
 
-- Features like on particular businesses
+- Features like information about particular businesses
 - Extensive Social Media Integration or Features
-
+## Data Model:
+### Entities:
+- User
+- Travel Guide
+- Accommodation
+- Community Event
+- Educational Resources
+- Health and Wellness Guide
+- Job search
+- Local Business
