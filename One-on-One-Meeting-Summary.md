@@ -9,7 +9,7 @@ We discussed the purpose of ValleyLife in assisting international students and n
 - He suggested adding specific details about different local businesses available, outlining what users can expect from each. This adds depth to the platform's information.
 ### Wireframes Variation:
 
-- He encouraged the creation of various wireframes to cater to different user preferences. This ensures inclusivity in design and a better understanding of user expectations.
+- He encouraged the creation of various wireframes to gather feedback on different user preferences. This ensures inclusivity in design and a better understanding of user expectations.
 ### Real Text Content in Wireframes:
 
 - Supported using actual text content in wireframes to provide a more realistic user experience. Mentioned the possibility of using ChatGPT for this purpose.
