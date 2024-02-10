@@ -15,7 +15,7 @@ We discussed the purpose of ValleyLife in assisting international students and n
 - He suggested using actual text content in wireframes to provide a more realistic user experience. Mentioned the possibility of using ChatGPT for this purpose.
 ### Classmate Feedback on Wireframes:
 
-- He explained the importance of gathering feedback from classmates who represent potential users. Their insights can significantly contribute to improving the overall design.
+- He explained the importance of gathering feedback from classmates representing potential users. Their insights can significantly contribute to improving the overall design.
 ### Enhanced FAQ Page:
 
 - He supported the idea of an FAQ page but suggested making it more detailed. Users should find quick and comprehensive answers to their queries.
@@ -27,7 +27,7 @@ He advised seeking feedback from classmates on the logo design. Displaying varia
 - Highlighted the significance of an iterative development process. Regularly incorporating feedback and adjusting will lead to a more refined and user-friendly platform.
 ### User-Centric Approach:
 
-- Stressed the importance of putting the user at the center of the design process. Actively involving potential users in feedback loops ensures the platform meets their needs.
+- Stressed the importance of putting the user at the centre of the design process. Actively involving potential users in feedback loops ensures the platform meets their needs.
 ### Project Overview Recap:
 
 - Reiterated the project's purpose and the key features identified for ValleyLife.
