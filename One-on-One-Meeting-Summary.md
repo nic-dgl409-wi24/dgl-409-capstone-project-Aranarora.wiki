@@ -4,7 +4,7 @@
 We discussed the purpose of ValleyLife in assisting international students and newcomers in the Comox Valley, focusing on comprehensive information and community involvement.
 ## Specific Recommendations and Feedback:
 
-###Company Details:
+### Company Details:
 
 - He suggested adding specific details about different local businesses available, outlining what users can expect from each. This adds depth to the platform's information.
 ### Wireframes Variation:
