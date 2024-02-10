@@ -12,13 +12,13 @@ We discussed the purpose of ValleyLife in assisting international students and n
 - He encouraged the creation of various wireframes to gather feedback on different user preferences. This ensures inclusivity in design and a better understanding of user expectations.
 ### Real Text Content in Wireframes:
 
-- Supported using actual text content in wireframes to provide a more realistic user experience. Mentioned the possibility of using ChatGPT for this purpose.
+- He suggested using actual text content in wireframes to provide a more realistic user experience. Mentioned the possibility of using ChatGPT for this purpose.
 ### Classmate Feedback on Wireframes:
 
-- Emphasized the importance of gathering feedback from classmates who represent potential users. Their insights can significantly contribute to improving the overall design.
+- He explained the importance of gathering feedback from classmates who represent potential users. Their insights can significantly contribute to improving the overall design.
 ### Enhanced FAQ Page:
 
-- Supported the idea of an FAQ page but suggested making it more detailed. Users should find quick and comprehensive answers to their queries.
+- He supported the idea of an FAQ page but suggested making it more detailed. Users should find quick and comprehensive answers to their queries.
 ### Logo Design Feedback:
 
 He advised seeking feedback from classmates on the logo design. Displaying variations can help identify preferences and potential improvements.
