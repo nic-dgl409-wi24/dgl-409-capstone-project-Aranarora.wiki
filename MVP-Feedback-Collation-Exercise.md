@@ -16,4 +16,4 @@
 2. Enhance content detail and include examples of links.
 3. Encouragement to provide information within 3 clicks.
 4. Address accessibility issues with the slider.
-Consider optimizing the approach with multiple cards for a smoother user experience.
+5. Consider optimizing the approach with multiple cards for a smoother user experience.
