@@ -11,7 +11,7 @@
 4. Encouragement to provide information within 3 clicks.
 5. Inclusion of necessary newcomer information related to sim, sin, IDs.
 
-Priority:
+### Priority:
 1. Inclusion of necessary newcomer information related to SIM, SIN, IDs.
 2. Enhance content detail and include examples of links.
 3. Encouragement to provide information within 3 clicks.
