@@ -18,7 +18,6 @@
 - Ensure brand style consistency, including buttons, links, and decorative elements.
  
 ### User Interaction Testing
- 
 #### UX Testing
 - Conduct user testing sessions to gather feedback on user interactions.
 - Perform observational testing through interviews with potential users.
@@ -39,7 +38,6 @@
 - Ensure appropriate login systems and security models for different user roles.
  
 ### Future Testing Activities
- 
 #### Usability Bug Testing and Review
 - Conduct usability bug testing to identify and address potential issues within the user interface.
 - Systematically test for glitches, inconsistencies, and unexpected behaviours to enhance the user experience.
@@ -49,7 +47,6 @@
 - Optimize the website's speed and responsiveness for a swift and efficient user experience.
  
 ### Research
- 
 #### Humor Integration
 - Infuse humour into the content to create a more engaging and relatable user experience.
 - Explore real-life experiences, anecdotes, and light-hearted humour to connect with users personally.
