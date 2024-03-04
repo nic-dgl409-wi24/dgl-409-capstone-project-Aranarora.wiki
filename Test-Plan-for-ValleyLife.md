@@ -1,5 +1,4 @@
-# ValleyLife
- 
+
 ## Required: 
  
 ### Quality Assurance (QA) Testing
