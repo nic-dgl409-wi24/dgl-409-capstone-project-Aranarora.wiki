@@ -17,6 +17,7 @@
 - Verify that images are accurately placed about the page content.
 - Ensure brand style consistency, including buttons, links, and decorative elements.
  
+
 ### User Interaction Testing
 #### UX Testing
 - Conduct user testing sessions to gather feedback on user interactions.
@@ -37,6 +38,7 @@
 - Review permissions on WordPress files for proper access control.
 - Ensure appropriate login systems and security models for different user roles.
  
+
 ### Future Testing Activities
 #### Usability Bug Testing and Review
 - Conduct usability bug testing to identify and address potential issues within the user interface.
@@ -46,13 +48,14 @@
 - Implement speed testing to evaluate the website's performance and load times.
 - Optimize the website's speed and responsiveness for a swift and efficient user experience.
  
+
 ### Research
 #### Humor Integration
 - Infuse humour into the content to create a more engaging and relatable user experience.
 - Explore real-life experiences, anecdotes, and light-hearted humour to connect with users personally.
  
+
 ### Planned Activities
- 
 #### Qualitative Testing and Feedback Surveys
 - Integrate feedback surveys to collect quantitative data on user satisfaction and preferences.
  
