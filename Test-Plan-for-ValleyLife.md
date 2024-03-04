@@ -1,8 +1,6 @@
 
 ## Required: 
- 
 ### Quality Assurance (QA) Testing
- 
 #### Navigation
 - Verify all links and buttons for proper functionality.
 - Test the navigation menu to ensure it works seamlessly across all pages.
