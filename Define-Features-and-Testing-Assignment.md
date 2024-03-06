@@ -1,54 +1,55 @@
 ## Features:
-### Working On:
+### Working On This Week:
 
 - Comprehensive Travel Guides
 - Assistance in Finding Suitable Accommodation
-- Comprehensive Guides on Healthcare Services, Hospitals, Wellness Activities, and Local Food Options
-- Easy Access to Job Listings and Information on Local Job-Seeking Strategies
 - Information on Support for International Students, including Visa Guidance and Academic Resources
 
-### Will Work On:
-
-- Community Forums and Events Calendar
+### Next Week
+- Comprehensive Guides on Healthcare Services, Hospitals, Wellness Activities, and Local Food Options
+- Easy Access to Job Listings and Information on Local Job-Seeking Strategies
 - Local Business Directories
+
+### Will Work On Next to next week:
+- Community Forums and Events Calendar
 - Communication Platform
 
 ## UX and QA Testing:
-### Navigation Testing:
 
+### Navigation Testing(This Week):
 - Verify all links and buttons for proper functionality.
 - Test the navigation menu to ensure seamless functionality across all pages.
 
-### Functionality Testing:
+### Functionality Testing(This Week):
 - Validate that all forms are submitted successfully.
 - Confirm that modals close properly.
 - Test hover states for consistency and responsiveness.
 
-### Content Testing:
+### Content Testing(This Week):
 - Check for typos and ensure correct spelling.
 - Verify images' accurate placement.
 - Ensure brand style consistency (buttons, links, decorative elements).
 
-### User Interaction Testing (UX):
+### User Interaction Testing (UX)(Next Week):
 - Conduct user testing sessions for feedback.
 - Perform observational testing through interviews.
 - Implement digital testing methods (card sorting, tree, A/B testing).
 - Evaluate page load speed, mobile responsiveness, and browser compatibility.
 
-### SEO Testing:
+### SEO Testing(Next Week):
 - Examine keyword usage and meta tags.
 - Review URL structure for search engine visibility.
 - Ensure proper usage of image alt text.
 
-### Accessibility Testing:
+### Accessibility Testing(Next Week):
 - Assess screen reader compatibility, keyboard navigation, and colour contrast.
 - Test website accessibility features for inclusivity.
 
-### Security Evaluation:
+### Security Evaluation(Next Week):
 - Review permissions on WordPress files for access control.
 - Ensure appropriate login systems and security models.
 
-### Future Testing Activities:
+### Future Testing Activities(Next to next week):
 - Usability Bug Testing and Review
 - Speed Testing and Optimization
 - Qualitative Testing and Feedback Surveys
