@@ -57,4 +57,5 @@
 ## Visual Design:
 ### Mood Board:
 - Url: https://xd.adobe.com/view/022cd188-0046-4765-867e-bc1b69b454ee-577f/
-![MOOD-BOARD-ValleyLife-Aran](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/4eaa74dc-4dc0-4010-8df1-e85ad7e86715)
+![MOOD-BOARD-ValleyLife-Aran](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/78f479bf-56ba-4296-8f39-81fbb1f8bfb8)
+
