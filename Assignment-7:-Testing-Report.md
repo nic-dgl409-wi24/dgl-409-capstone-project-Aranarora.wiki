@@ -1,14 +1,14 @@
 ## Goal of Testing:
 - The goal of this testing was to assess the usability, functionality, content quality, overall website performance, accessibility, and user acceptance of the website. The objective was to identify any issues or areas for improvement based on user feedback.
 
-## Methodology:
-- I employed a multi-faceted approach to conduct comprehensive website testing. The methodology included the following components:
+## Methode:
+- I employed a multi-faceted approach to conduct comprehensive website testing. The method included the following components:
 
 ### Navigation Testing:
 - Test: Opened the website and navigated to each page using the navigation menu. Verified the functionality of all links and ensured consistency across pages. It was confirmed that clicking the website logo led to the home page.
 
 ### Content Testing:
-- Test: Scanned each page for typos and spelling errors. Verified image placement and adherence to brand style guidelines for decorative elements, buttons, and links.
+- Test: Scanned each page for typos and spelling errors and verified image placement and adherence to brand style guidelines for decorative elements, buttons, and links.
 
 ### Overall Website Testing:
 - Checklist: Ensured website responsiveness across devices, tested cross-browser compatibility, assessed loading efficiency, and checked for console errors or warnings.
@@ -59,5 +59,5 @@ Accessibility Testing:
 ### For future testing iterations, the following adjustments will be made:
 - Increase sample size for user acceptance testing to gather more comprehensive feedback.
 - Refine survey questions to extract more nuanced insights and align with specific testing objectives.
-- Conduct usability testing sessions to observe user interactions in real-time and identify usability issues more effectively.
+- Conduct usability testing sessions to observe user interactions in real time and identify usability issues more effectively.
 - Collaborate with user experience experts to develop a more robust testing framework and ensure comprehensive coverage of usability aspects.
