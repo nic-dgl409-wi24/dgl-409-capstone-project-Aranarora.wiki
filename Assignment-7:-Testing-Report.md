@@ -35,8 +35,8 @@ Accessibility Testing:
 - User acceptance testing provided valuable feedback on user satisfaction and feature preferences.
 - Survey responses offered insights into usability and specific areas for enhancement.
 - Card sorting sessions yielded valuable insights into user preferences for information organization.
+![IMG_5995](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/e6e85e18-91db-41d5-921e-60ea2189df33)
 
-![IMG_5995](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/e17e7c70-ae3b-4c0d-b0d6-d6f508c0e02e)
 
 
 ## Analysis and Interpretation:
