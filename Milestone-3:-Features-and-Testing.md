@@ -1,6 +1,6 @@
 ## Features Implemented:
 - **Comprehensive Travel Guides**: ValleyLife provides detailed travel guides to help newcomers and international students confidently plan their journey to the Comox Valley.
-- Information on Support for International Students: ValleyLife provides information on support for international students, including documents, guidance and academic resources, to ensure a seamless transition into the educational system of the Comox Valley.
+- **Information on Support for International Students**: ValleyLife provides information on support for international students, including documents, guidance and academic resources, to ensure a seamless transition into the educational system of the Comox Valley.
 
 ## **Features in progress**:
 - Assistance in Finding Suitable Accommodation: The platform assists users in finding suitable accommodation by offering rental listings, neighbourhood information, and details about community services.
