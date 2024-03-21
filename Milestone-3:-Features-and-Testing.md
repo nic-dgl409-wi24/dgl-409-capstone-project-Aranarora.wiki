@@ -3,7 +3,7 @@
 - **Information on Support for International Students**: ValleyLife provides information on support for international students, including documents, guidance and academic resources, to ensure a seamless transition into the educational system of the Comox Valley.
 
 ## **Features in progress**:
-- Assistance in Finding Suitable Accommodation: The platform assists users in finding suitable accommodation by offering rental listings, neighbourhood information, and details about community services.
+- **Assistance in Finding Suitable Accommodation**: The platform assists users in finding suitable accommodation by offering rental listings, neighbourhood information, and details about community services.
 
 - **Comprehensive Guides on Healthcare Services, Hospitals, Wellness Activities, and Local Stores**: ValleyLife offers extensive guides on essential services, including healthcare, wellness activities, and local stores, ensuring users access to necessary resources for maintaining a healthy lifestyle.
 
