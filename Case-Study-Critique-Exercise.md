@@ -2,7 +2,7 @@
 
 ## Ranking and Explanation:
 
-### 1. Smile Chart:
+### 1. Smile Chart: https://learndigital.dev/students/jason-elumbaring-2/
 
 - Reasoning: 
   - The project offers a concise and precise overview, facilitating an understanding of its purpose and objectives.
@@ -18,7 +18,7 @@
 
 ### 2. Dope Shop:
 
-- Reasoning: 
+- Reasoning: https://learndigital.dev/students/ravi-punia/ 
 
   - The project demonstrates strong execution but needs to catch up in complexity and emphasis on marketing strategies.
 
@@ -31,7 +31,7 @@
   - Overall, the project demonstrates competence in execution and understanding of project management fundamentals, suggesting promising prospects with further refinement and expansion.
 
 
-### 3. Professional Portfolio Website:
+### 3. Professional Portfolio Website: https://learndigital.dev/students/mariaelena-cossio-clark-2/
 
 - Reasoning: 
 
