@@ -16,9 +16,9 @@
   - The project demonstrates proficiency in front and backend technologies, indicating a solid grasp of the technological landscape and its application in real-world scenarios.
 
 
-### 2. Dope Shop:
+### 2. Dope Shop: https://learndigital.dev/students/ravi-punia/
 
-- Reasoning: https://learndigital.dev/students/ravi-punia/ 
+- Reasoning:  
 
   - The project demonstrates strong execution but needs to catch up in complexity and emphasis on marketing strategies.
 
