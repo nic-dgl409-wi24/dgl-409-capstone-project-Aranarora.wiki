@@ -29,6 +29,8 @@
   - Result: Offered insights into usability and specific areas, such as some ideas related to enhancing the International student page. To make the ideas, add the links to the original site for more information.
 
 ## Card Sorting Testing:
+![IMG_5995](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/603de81a-3bc9-4491-8e78-6e0b3d9167a0)
+
 - Method: Conducted sessions with representative users to gather feedback on the intuitiveness of information architecture in the site structure.
   - Result: Yielded valuable insights into user preferences for information organization.
 
@@ -66,5 +68,5 @@
 
   - Increase sample size for user acceptance testing to gather more comprehensive feedback.
   - Refine survey questions to extract more nuanced insights and align with specific testing objectives.
-  - Conduct usability testing sessions to observe user interactions in real time and identify usability issues more effectively.
+  - Conduct usability testing sessions to observe user interactions in real-time and identify usability issues more effectively.
   - Collaborate with user experience experts to develop a more robust testing framework and ensure comprehensive coverage of usability aspects.
