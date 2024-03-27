@@ -1,3 +1,6 @@
+
+[Valley Life Case Study.pdf](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/files/14767421/Valley.Life.Case.Study.pdf)
+
 ## Introduction:
 - Valley Life is a community platform to support newcomers and international students in the Comox Valley area. It aims to provide comprehensive resources, guidance, and connections to help individuals integrate seamlessly into the community.
 
