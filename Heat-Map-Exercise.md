@@ -37,13 +37,18 @@ As Shyam and Meet performed the assigned tasks, I monitored the Microsoft Clarit
 Accessing the Microsoft Clarity dashboard within WordPress, I navigated to the sections for viewing heatmaps and real-time recordings.
 
 **Analyzing Heatmaps:**
+<img width="1440" alt="Screenshot 2024-03-28 at 4 38 32 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/6954137b-c03b-4c21-8870-8e89789d880a">
+<img width="1440" alt="Screenshot 2024-03-28 at 4 37 59 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/9bffe7b6-052b-410c-9af1-af075be093fb">
 I examined the heatmaps to visualize user interaction patterns, focusing on high and low-engagement areas. Analyzing the heatmaps helped me identify where users were most active on the website and areas that needed improvement.
 
 **Reviewing Recordings:**
+<img width="1440" alt="Screenshot 2024-03-28 at 4 39 08 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/c3fa7580-447a-492a-b7dc-a538c2e958a4">
+<img width="1440" alt="Screenshot 2024-03-28 at 4 40 12 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/0f20bee2-00c5-47db-8340-fea6c5fc69d3"
 I reviewed the real-time recordings to gain deeper insights into Shyam and Meet's behaviour as they navigated through the website and interacted with various elements. This allowed me to understand their actions and identify any potential usability issues.
 
 ## Analyzing and Integrating Data:
-
+<img width="1440" alt="Screenshot 2024-03-28 at 4 42 40 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/54283862-991a-450f-9bb5-5a5f0995139d">
+<img width="1440" alt="Screenshot 2024-03-28 at 4 43 57 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/3b033a87-2cc9-4ea1-8d65-23ff1e171733">
 **Analyzing Insights:**
 After collecting and exploring the data, I analyzed it to identify patterns and trends in user behaviour. This involved noting popular navigation paths, high user engagement areas, and potential usability issues.
 
