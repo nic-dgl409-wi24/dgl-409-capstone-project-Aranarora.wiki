@@ -69,3 +69,11 @@
 
   - Visit your live site's URL in a web browser to ensure everything is working as expected.
   - Test various pages, functionality, and forms to confirm that the migration was successful.
+
+## To make this project work locally:
+- User needs to download Wordpress locally.
+- Instal the zip files from the updraft plugin.
+- Upload the file through updraft.
+- By clicking existing data available.
+- And upload the zip files.
+- I added the SQL file. The user can upload that through php my admin to make it work locally.
