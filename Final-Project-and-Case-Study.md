@@ -114,6 +114,7 @@
 - Community Forums and Events Calendar
 - Local Business Directories
 
+## **Case Study**
 
 [Valley Life Case Study.pdf](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/files/14767421/Valley.Life.Case.Study.pdf)
 ## My Role:
