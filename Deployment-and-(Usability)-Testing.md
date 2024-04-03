@@ -146,3 +146,53 @@
 
 ### Mobile Phone Testing:
 - For mobile phone testing, I utilized both Android and iOS devices to evaluate the ValleyLife platform on different operating systems. By accessing the platform through mobile web browsers, I assessed its responsiveness, layout, and usability on smaller screens. I paid close attention to touch interactions, navigation menus, and content readability. Mobile phone testing allowed me to simulate real-world usage scenarios, such as accessing ValleyLife on the go or while commuting. It also provided valuable feedback on the platform's mobile optimization and performance, ensuring a seamless user experience for users accessing ValleyLife from their smartphones.
+
+## Heat Maps Analysis:
+
+### Overview:
+- Heat maps provide valuable insights into user interactions with the ValleyLife platform, highlighting areas of high engagement and indicating potential areas for improvement.
+
+### Findings:
+
+- Homepage: The "Services" section received the highest concentration of clicks, indicating significant user interest in accessing services offered by ValleyLife.
+- Travel Guides: Users showed a strong preference for the "Travel Guides" section, with a high number of clicks on destination-specific guides, suggesting a high demand for travel-related information.
+- Accommodation: The "Accommodation" section saw moderate engagement, with users exploring rental listings and neighborhood information.
+Community Events: Users demonstrated interest in community events, with clicks distributed evenly across various events listed in the calendar.
+- Job Search: The "Job Search" section received moderate engagement, indicating users' interest in accessing local job listings and employment opportunities.
+
+### Action Item:
+
+- Footer Mobile Optimization:
+
+  - Objective: Ensure seamless functionality and visibility of the footer section on mobile screens to enhance user experience and navigation.
+  - Steps:
+  - Implement responsive design techniques to adjust the footer layout and elements based on screen size.
+  - Utilize collapsible or accordion-style navigation for footer links to conserve screen space while maintaining accessibility.
+  - Test footer functionality across various mobile devices and screen resolutions to identify and address issues.
+
+- Form Styling:
+
+  - Objective: Enhance forms’ visual appeal and usability throughout the ValleyLife platform to improve user engagement and interaction.
+  - Steps:
+  - Implement a cohesive design language for all forms, ensuring consistency in colour schemes, fonts, and spacing.
+  - Utilize clear and intuitive labelling for form fields to guide users effectively.
+  - Enhance input fields with appropriate styling, including border-radius, background colour, and placeholder text.
+  - Customize submission buttons to be visually prominent and indicate explicit action.
+
+## User Flows Analysis:
+
+- Overview: User flows illustrate the paths users take while navigating through the ValleyLife platform, highlighting common pathways and potential drop-off points.
+
+### Findings:
+
+- Homepage to Services: A significant number of users navigated from the homepage directly to the "Services" section, indicating a clear interest in accessing service-related information.
+- Travel Guides Exploration: Many users followed a user flow from the homepage to specific travel guides, suggesting a strong interest in exploring destination-specific content.
+- Accommodation Search: Users frequently followed a user flow from the homepage to the "Accommodation" section, indicating a common pathway for those seeking housing information.
+- Community Events Attendance: Some users followed a user flow from the homepage to the "Community Events" section and then proceeded to RSVP for specific events, demonstrating active community engagement.
+- Job Search Activity: A subset of users navigated from the homepage to the "Job Search" section and subsequently applied for job listings, indicating a desire for employment opportunities within the community.
+
+### Action Items:
+
+- Streamline user flows from the homepage to key sections such as travel guides, accommodation, and community events to improve user navigation and reduce friction.
+- Implement personalized recommendations and targeted prompts to encourage user engagement with specific sections, such as job listings and community events.
+- Continuously monitor user flows and iterate on the platform's design and functionality to optimize the user experience and drive user engagement.
