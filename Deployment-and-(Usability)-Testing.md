@@ -72,8 +72,8 @@
 
 ## To make this project work locally:
 - User needs to download Wordpress locally.
-- Instal the zip files from the updraft plugin.
-- Upload the file through updraft.
+- Instal the zip files from the updraft plugin backup folder.
+- Upload the file through updraft locally.
 - By clicking existing data available.
 - And upload the zip files.
 - I added the SQL file. The user can upload that through php my admin to make it work locally.
