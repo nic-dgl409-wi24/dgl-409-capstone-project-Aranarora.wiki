@@ -66,6 +66,9 @@
 ## Detailed Interaction Data using Clarity:
 
 - Utilizing Clarity, detailed interaction data is collected to gain insights into user behaviour and engagement patterns. This data informs decision-making processes, allowing for optimizations of ValleyLife's functionality and overall user experience.
+<img width="1440" alt="Screenshot 2024-04-02 at 8 32 41 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/66a7b0b1-a57b-4e28-8c72-05d9736b143a">
+<img width="1440" alt="Screenshot 2024-04-02 at 8 33 50 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/938f732c-8d5c-48a8-8ee5-c4b6989c6e22">
+<img width="1006" alt="Screenshot 2024-04-02 at 11 19 49 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/2f92192c-a9f3-47e3-9924-160586c6802f">
 
 ## Feedback from Individuals Similar to Target User Personas:
 
