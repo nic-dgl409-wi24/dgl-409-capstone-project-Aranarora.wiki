@@ -196,3 +196,7 @@ Community Events: Users demonstrated interest in community events, with clicks d
 - Streamline user flows from the homepage to key sections such as travel guides, accommodation, and community events to improve user navigation and reduce friction.
 - Implement personalized recommendations and targeted prompts to encourage user engagement with specific sections, such as job listings and community events.
 - Continuously monitor user flows and iterate on the platform's design and functionality to optimize the user experience and drive user engagement.
+
+### Screenshots:
+<img width="1440" alt="Screenshot 2024-04-02 at 8 33 50 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/35250ca6-e773-407d-a691-014573315e84">
+<img width="1440" alt="Screenshot 2024-04-02 at 8 32 41 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/8fb0c236-cec1-4b55-967e-190f5605e18b">
