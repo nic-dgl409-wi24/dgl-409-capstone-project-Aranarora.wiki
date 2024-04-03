@@ -94,8 +94,9 @@
 ## Performance
 
 - ValleyLife is optimized for performance, focusing on minimizing page load times, optimizing images and resources, and utilizing caching techniques. Regular monitoring of website performance metrics ensures prompt resolution of any issues affecting user experience, maintaining optimal performance.
-<img width="1440" alt="Screenshot 2024-04-02 at 8 33 50 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/6f8d0a18-f0f9-415e-b97f-b433aac5dd89">
-<img width="1440" alt="Screenshot 2024-03-28 at 4 38 32 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/91d95963-0a28-4acc-9f81-5595a4bdb8ce">
+<img width="1436" alt="Screenshot 2024-04-02 at 10 58 01 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/d6de79df-c709-4947-9aba-3f4bd78f0f8f">
+<img width="1440" alt="Screenshot 2024-04-02 at 10 57 05 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/ab6b1ad6-92a5-42dc-be3c-e9a528ac4fc6">
+
 
 ## Design Consistency:
 
