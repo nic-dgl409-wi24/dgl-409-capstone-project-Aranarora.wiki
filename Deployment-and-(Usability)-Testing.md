@@ -200,3 +200,4 @@ Community Events: Users demonstrated interest in community events, with clicks d
 ### Screenshots:
 <img width="1440" alt="Screenshot 2024-04-02 at 8 33 50 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/35250ca6-e773-407d-a691-014573315e84">
 <img width="1440" alt="Screenshot 2024-04-02 at 8 32 41 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/8fb0c236-cec1-4b55-967e-190f5605e18b">
+<img width="1006" alt="Screenshot 2024-04-02 at 11 19 49 PM" src="https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/a1396a39-2514-403c-845c-5691b8277154">
