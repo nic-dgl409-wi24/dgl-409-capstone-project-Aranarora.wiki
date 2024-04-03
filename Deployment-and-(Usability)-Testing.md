@@ -77,3 +77,61 @@
 - By clicking existing data available.
 - And upload the zip files.
 - I added the SQL file. The user can upload that through php my admin to make it work locally.
+
+## User Testing Documentation
+### Project 1: Urban Glide - Meet Project
+
+- Date: March 28, 2024
+
+- Objective: To evaluate the user experience and functionality of Urban Glide, a meet-up planning application.
+
+#### Methodology:
+- Meet gives me an overview of Urban Glide's features, including creating and joining events, setting preferences, and messaging other users. As a user, I was tasked with performing specific tasks, such as finding the nearest scooter by adding a zip code.
+
+#### Findings:
+
+- The search scooter was very straightforward, and I appreciated the ability to search on specific locations.
+- Navigation through the web app was intuitive, and the search feature effectively displayed nearby scooters based on location.
+- I encountered some issues with the mobile screen. I explained to him how he could fix those.
+ 
+#### Next Steps:
+- Minor UI and UX improvements to streamline the site’s responsiveness.
+- Consider incorporating additional social features to enhance user engagement.
+
+### Project 2: The Fit Finder - Shyam Project
+
+- Date: March 30, 2024
+
+- Objective: To assess the usability and effectiveness of Shyam The Fit Finder, a fitness recommendation app.
+
+
+#### Methodology:
+- Shyam gave me an overview of The Fit Finder's features, including personalized workout recommendations, nutrition tracking, and progress monitoring. As a user, I was tasked with setting fitness goals, tracking a workout session, and exploring nutrition recommendations.
+
+#### Findings:
+
+- I appreciated the personalized workout recommendations based on my fitness goals and activity level.
+- The activity-finding feature was intuitive and allowed for easy-to-find activities nearby.
+
+#### Next Steps:
+
+- Continue refining workout recommendation algorithms based on user feedback and preferences.
+- Suggestion to improve the activity level screen for smaller screen size
+
+### Project 3: Simplified -  Jenelle Project
+
+- Date: April 1, 2024
+
+- Objective: To evaluate the user experience and functionality of Jenelle Simplified, a UI and UX learning web application.
+
+#### Methodology:
+- Jenelle provided me with an overview of Jenelle Simplified's features, including lessons on UI design principles, UX best practices, and interactive exercises. As a user, I was tasked with navigating through the website, completing lessons, and providing feedback on the learning experience.
+
+#### Findings:
+- I found the website layout clean and easy to navigate, with intuitive menu navigation and clear lesson organization.
+- The lessons were well-structured, with informative content and interactive elements that facilitated learning.
+- I appreciated the inclusion of real-world examples and case studies to illustrate key concepts in UI and UX design.
+
+#### Next Steps:
+- Minor UI and UX improvements to streamline the site’s responsiveness.
+- Consider incorporating additional social features to enhance user engagement.
