@@ -1,5 +1,6 @@
 ## Biography:
 - Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. Proficient in a range of languages and platforms including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more, I craft dynamic and user-centric websites and applications. From front-end design to back-end functionality, I ensure seamless integration and optimal user experience. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
+- Img: Artboard-1@2x.png
 
 ### Linkedin: https://www.linkedin.com/in/aran-arora-9a561524a/?trk=contact-info
 
@@ -20,6 +21,7 @@
 ### User Personas, Stories, and Journeys:
 - Aisha Malik and Maria Rodriguez, two distinct personas, illustrate the diverse needs of newcomers to the Comox Valley. Aisha, an international student, benefits from Valley Life's guidance in seamlessly transitioning into Canadian academic and social life. Similarly, Maria, a single mother and healthcare professional, relies on Valley Life for settling into her new community while juggling work and family responsibilities.
 
+
 ### Tech Stack:
 - The development of Valley Life relied on the WordPress platform, with the WordPress Block Theme plugin enabling custom block-based layouts. Development and customization occurred using VS Code, with version control managed through GitHub.
 
@@ -30,6 +32,7 @@
 ### Mood Board:
 
 - To set the project's tone, I developed a mood board, gathering inspiration from the local environment, culture, and community. This step was essential as it infused authenticity into the project's visual identity. It was an enjoyable process, envisioning how the platform would reflect the unique essence of the Comox Valley. By blending elements inspired by the region's landscapes and traditions, I ensured that Valley Life resonated harmoniously with its surroundings, creating a captivating user experience.
+- Img: aran_arora_mood-board.png
 
 ### Logo:
 
