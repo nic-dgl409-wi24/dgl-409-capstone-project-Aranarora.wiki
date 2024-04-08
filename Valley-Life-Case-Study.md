@@ -6,8 +6,6 @@ ranging from project management and UX analysis to design, lo-fi prototyping, an
 front-end development for the website.
 
 ## Introduction:
-- Valley Life is a community platform to support newcomers and international students in the Comox Valley area. It aims to provide comprehensive resources, guidance, and connections to help individuals integrate seamlessly into the community.
-## Introduction:
 - Valley Life is a community platform to support newcomers and international
 students in the Comox Valley area. It aims to provide comprehensive resources,
 guidance, and connections to help individuals integrate seamlessly into the
