@@ -1,0 +1,76 @@
+## Meet: Urban Glid
+### Primary goal:
+
+- The primary goal seems to be facilitating easy access to e-scooters for users. However, the exact objectives and target audience are not clearly defined.
+- Challenges faced by users, such as difficulties in finding scooters or navigating through the website, are not adequately addressed.
+
+### Purpose:
+
+- The purpose of making commuting with electric scooters easier seems evident, but the execution may not align with this goal due to navigation and functionality issues.
+
+### Navigation:
+
+- Navigation appears to be problematic, especially with the sign-in and sign-out pages not functioning correctly.
+- Clear calls-to-action are lacking, and the path to completing desired actions, like booking a scooter, may not be intuitive.
+
+### Content Evaluation:
+
+- User-centric language seems to be utilized effectively, but content relevance and engagement potential are not thoroughly evaluated.
+- There may be an overload of information or a lack of clarity in presenting content.
+
+### Usability:
+
+- Usability issues are evident, particularly in the completion of desired actions like booking a scooter.
+- The verification of user-friendly paths to all pages seems to be lacking, especially with broken sign-in and sign-out functionality.
+
+### Aesthetics and Visual Impact:
+
+- The aesthetics and visual appeal of the website seem satisfactory, with attention to design details such as hover effects and user-centric language.
+
+### Review Testing and User Feedback Process:
+
+- Although attempts to incorporate user feedback and testing seem to have been made, the execution may not meet user expectations or effectively address their needs.
+
+- In summary, while the urban glid project shows promise in terms of aesthetics and initial purpose, there are significant shortcomings in navigation, functionality, and user experience that need to be addressed to fulfill its objectives effectively. Further refinement and user testing are recommended to improve the overall usability and functionality of the website.
+
+## Shyam: FitFinder
+### Primary Goals:
+
+- The primary goal of FitFinder seems to be helping users discover nearby activities based on their energy levels and preferences, as well as providing a platform for sharing user experiences.
+- The project effectively addresses challenges users may face in finding suitable activities and aims to enhance user experience by incorporating user stories and ratings.
+
+### Purpose:
+
+- The purpose of the website, targeting users seeking nearby activities based on their energy levels and preferences, is well-defined.
+- Challenges users may face in discovering activities are addressed through the platform's functionality, although content clarity and usability issues are present.
+
+### Navigation:
+
+- Navigation appears to be problematic, especially with issues related to mobile screen navigation and broken site functionality on mobile screen.
+- While there are efforts to provide clear navigation, such as the use of energy level buttons and the "Explore" button, there are usability issues, particularly with the "free only" button not expressing its importance clearly.
+
+### Content Evaluation:
+
+- The relevance and quality of website content may be lacking, particularly in terms of clarity and understanding.
+- While there seems to be alignment with user journey stages and user-centric language, consistency between content and offered services lacking.
+
+### Usability:
+
+- Usability issues, such as broken functionality and difficulties in navigating the site, detract from the overall user experience.
+Responsiveness is missing, which affects the site's usability across different devices.
+
+### Aesthetics and Visual Impact:
+
+- The website appears visually appealing overall, but inconsistencies in color choice detract from the overall aesthetic coherence.
+Changes reflecting feedback from users indicate a commitment to improving the site's visual impact and usability.
+
+### Review Testing and User Feedback Process:
+
+- The project reflects changes based on user feedback, indicating a commitment to incorporating user input and continuously improving the platform.
+
+- In summary, while FitFinder addresses core objectives and targets user needs effectively, there are significant usability and content clarity issues that need to be addressed to enhance the overall user experience. Improving navigation, content clarity, consistency, and responsiveness are essential for optimizing the platform's usability and effectiveness.
+
+
+
+
+
