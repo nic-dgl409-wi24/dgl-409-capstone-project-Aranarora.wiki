@@ -34,6 +34,7 @@
 - In summary, while the urban glid project shows promise in terms of aesthetics and initial purpose, there are significant shortcomings in navigation, functionality, and user experience that need to be addressed to fulfill its objectives effectively. Further refinement and user testing are recommended to improve the overall usability and functionality of the website.
 
 ## Shyam: FitFinder
+
 ### Primary Goals:
 
 - The primary goal of FitFinder seems to be helping users discover nearby activities based on their energy levels and preferences, as well as providing a platform for sharing user experiences.
@@ -70,7 +71,47 @@ Changes reflecting feedback from users indicate a commitment to improving the si
 
 - In summary, while FitFinder addresses core objectives and targets user needs effectively, there are significant usability and content clarity issues that need to be addressed to enhance the overall user experience. Improving navigation, content clarity, consistency, and responsiveness are essential for optimizing the platform's usability and effectiveness.
 
+## Janelle Chandass: Design Thinking Simplified
 
+### Purpose:
 
+- The core objectives, target audience, pain points, and commercial viability of the website seem to be well-identified.
+- Primary tasks and goals are defined, and the intended user community, including demographics and needs, is specified.
+- Challenges users may face are considered, and efforts are made to address them effectively.
+- Commercial viability, including market demand and revenue opportunities, appears to be assessed adequately.
+
+### Navigation:
+
+- Overall, the navigation seems clean and clear, with ease of use and information location being evaluated positively.
+
+- Accessibility and visibility of the navigation menu are assessed, although a suggestion is made for a left-side icon/right-side menu approach.
+- Clarity of content separation and connection is evaluated positively.
+- Dropdown menu in mobile screen, missing centeral approach of site and menu looks very small.
+- Hover effects and alignment with business scope and clear calls-to-action are noted to be satisfactory.
+
+### Content Evaluation:
+
+- The relevance and quality of website content are reviewed positively.
+- Alignment with user journey stages and consistency between content and offered services are assessed to be good.
+- Content frequency, engagement potential, user-centric language, and clear value proposition are all evaluated positively.
+- Presentation clarity and avoiding content overload are noted as well-designed and expressed.
+
+### Usability:
+
+- Ease of use and completing desired actions, website loading speed, navigational intuitiveness, link clarity, and accessibility meet high standards.
+- User-friendly paths to all pages, intuitiveness of unique functionalities, and responsiveness across diverse user devices are noted to be satisfactory.
+
+### Aesthetics and Visual Impact:
+
+- Design and visual appeal, alignment with user focus, color scheme harmony with the brand, font usage for readability, and content hierarchy are all evaluated positively.
+- No inconsistencies between design and content are noted.
+
+### Review Testing and User Feedback Process:
+
+- Evidence of testing and user feedback collection is evaluated positively.
+- Code development using industry standards and appropriate organization is noted.
+- Interviews to gauge user experience and understanding, seeking insights on content for enhancing engagement, and utilizing software tools for efficient feedback collection are all commended.
+
+- Overall, the Design Thinking Simplified website seems to have been well-designed and implemented, meeting high standards in terms of purpose, navigation, content evaluation, usability, aesthetics, and user feedback utilization. There are minor suggestions for improvement, but overall, the website appears to effectively meet its objectives and cater to its target audience.
 
 
