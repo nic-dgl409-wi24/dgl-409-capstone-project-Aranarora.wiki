@@ -1,3 +1,7 @@
+Image folder:
+[grad-case-study.zip](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/files/14930118/grad-case-study.zip)
+
+
 ## Biography:
 - Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. Proficient in a range of languages and platforms including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more, I craft dynamic and user-centric websites and applications. From front-end design to back-end functionality, I ensure seamless integration and optimal user experience. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
 - Img: Artboard-1@2x.png
