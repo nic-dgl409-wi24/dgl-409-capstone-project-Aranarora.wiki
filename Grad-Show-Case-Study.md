@@ -3,7 +3,7 @@ Image folder:
 
 
 ## Biography:
-- Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. Proficient in a range of programming languages and platforms including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more, I craft dynamic and user-centric websites and applications. From front-end design to back-end functionality, I ensure seamless integration and optimal user experience. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
+- Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. I craft dynamic and user-centric websites and applications. I am proficient in various programming languages and platforms, including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more. I ensure seamless integration and optimal user experience, from front-end design to back-end functionality. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
 - Img: Artboard-1@2x.png
 
 ### Linkedin: https://www.linkedin.com/in/aran-arora-9a561524a/?trk=contact-info
@@ -42,12 +42,12 @@ Image folder:
 
 ### Logo:
 
-- For the logo, I intricately merged the letters 'V' and 'L' to visually convey unity. Utilizing Adobe Illustrator, I meticulously intertwined the letters, blending modern and traditional elements seamlessly. To heighten authenticity, I incorporated a subtle map design at the bottom, symbolizing a profound connection to the local environment and community. This meticulous process guarantees that the logo genuinely represents Valley Life's ethos and principles.
+- I intricately merged the letters 'V' and 'L' for the logo to visually convey unity. Utilizing Adobe Illustrator, I carefully intertwined the letters, blending modern and traditional elements seamlessly. To heighten authenticity, I incorporated a subtle map design at the bottom, symbolizing a profound connection to the local environment and community. This process guarantees that the logo represents Valley Life's ethos and principles.
 - Img: aran_arora_logo.img
 
 ### Sitemap: 
+- With attention to detail, I developed a comprehensive sitemap for the Valley Life website. This blueprint outlined the hierarchical structure of pages and their interconnections, aiming to streamline navigation and enhance user experience. From the homepage to subpages covering education, housing, healthcare, and community events, every aspect was strategically organized to ensure users could easily find the information they needed.
 
-- I meticulously developed a comprehensive sitemap for the Valley Life website. This blueprint outlined the hierarchical structure of pages and their interconnections, aiming to streamline navigation and enhance user experience. From the homepage to subpages covering education, housing, healthcare, and community events, every aspect was strategically organized to ensure users could easily find the information they needed.
 - Img: aran_arora_Sitemap.img
 
 ### Wireframe: 
@@ -58,7 +58,7 @@ Image folder:
 
 ### Testing and Refinement:
 
-- I ensured the platform's functionality, usability, and responsiveness across devices. User feedback drove iterative improvements, resulting in optimizations like image resizing and font preloading to enhance loading times and user experience. My meticulous attention to detail and extensive design and coding efforts ensured that the platform met industry standards and exceeded user expectations.
+- I ensured the platform's functionality, usability, and responsiveness across devices. User feedback drove iterative improvements, resulting in optimizations like image resizing and font preloading to enhance loading times and user experience. My attention to detail and extensive design and coding efforts ensured that the platform met industry standards and exceeded user expectations.
 
 ### Deployment and Launch:
 
