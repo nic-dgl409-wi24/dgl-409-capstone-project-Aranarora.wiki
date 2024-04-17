@@ -3,7 +3,7 @@ Image folder:
 
 
 ## Biography:
-- Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. Proficient in a range of languages and platforms including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more, I craft dynamic and user-centric websites and applications. From front-end design to back-end functionality, I ensure seamless integration and optimal user experience. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
+- Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. Proficient in a range of programming languages and platforms including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more, I craft dynamic and user-centric websites and applications. From front-end design to back-end functionality, I ensure seamless integration and optimal user experience. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
 - Img: Artboard-1@2x.png
 
 ### Linkedin: https://www.linkedin.com/in/aran-arora-9a561524a/?trk=contact-info
@@ -18,13 +18,13 @@ Image folder:
 
 ### Define Goals + Objectives
 
-- To address the challenges faced by newcomers to the Comox Valley, including navigating unfamiliar streets, understanding local customs, and accessing essential services, my objective was to:
+- To address the challenges faced by newcomers to the Comox Valley, including navigating  through the settlement process, understanding the local community, and accessing essential services, my objective was to:
   - Provide comprehensive guidance: I developed a centralized platform offering tailored information and resources to assist newcomers in navigating the Comox Valley effectively.
   - Foster confidence and connection: I created an environment that fostered confidence among newcomers and facilitated cultural integration by addressing their specific needs.
   - Enhance accessibility: I ensured that essential services and resources were easily accessible to newcomers, reducing barriers to integration and fostering a sense of belonging in the community.
 
 ### User Personas:
-- Aisha Malik and Maria Rodriguez, two distinct personas, illustrate the diverse needs of newcomers to the Comox Valley. Aisha, an international student, benefits from Valley Life's guidance in seamlessly transitioning into Canadian academic and social life. Similarly, Maria, a single mother and healthcare professional, relies on Valley Life for settling into her new community while juggling work and family responsibilities.
+- Aisha Malik and Maria Rodriguez, two distinct personas, illustrate the diverse needs of newcomers to the Comox Valley. Aisha, an international student, benefits from Valley Life's guidance in seamlessly transitioning into Canadian academic and social life. Similarly, Maria, a single mother and healthcare professional, relies on Valley Life to settle into her new community while juggling work and family responsibilities.
 - Img: 2 small: aran_arora_user_persona_1.png, aran_arora_user_persona_2.png
 
 ### Tech Stack:
