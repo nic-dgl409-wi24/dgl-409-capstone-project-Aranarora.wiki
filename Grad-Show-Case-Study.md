@@ -3,8 +3,7 @@ Image folder:
 
 
 ## Biography:
-- Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. I craft dynamic and user-centric websites and applications. I am proficient in various programming languages and platforms, including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more. I ensure seamless integration and optimal user experience, from front-end design to back-end functionality. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
-
+Since childhood, computers have fascinated me, fueling a passion for design and development. Now, at NIC, I'm bringing that passion to life. I craft dynamic and user-centric websites and applications. I am proficient in various programming languages and platforms, including HTML, CSS, SCSS, JavaScript, WordPress, PHP, Java, and more. I ensure seamless integration and optimal user experience, from front-end design to back-end functionality. Notable projects like Capstone 1, Capstone 2, and other class projects showcase my ability to create intuitive and responsive sites, driven by a commitment to staying ahead of industry trends and continuously enhancing my development skills.
 - Img: Artboard-1@2x.png
 
 ### Linkedin: https://www.linkedin.com/in/aran-arora-9a561524a/?trk=contact-info
@@ -20,7 +19,7 @@ Image folder:
 
 ### Define Goals + Objectives
 
-- To address the challenges faced by newcomers to the Comox Valley, including navigating  through the settlement process, understanding the local community, and accessing essential services, my objective was to:
+- To address the challenges faced by newcomers to the Comox Valley, including navigating through the settlement process, understanding the local community, and accessing essential services, my objective was to:
   - Provide comprehensive guidance: I developed a centralized platform offering tailored information and resources to assist newcomers in navigating the Comox Valley effectively.
   - Foster confidence and connection: I created an environment that fostered confidence among newcomers and facilitated cultural integration by addressing their specific needs.
   - Enhance accessibility: I ensured that essential services and resources were easily accessible to newcomers, reducing barriers to integration and fostering a sense of belonging in the community.
@@ -37,11 +36,11 @@ Image folder:
 
 ### Planning:
 
-- In the initial phases of the Valley Life project, my primary aim was crystal clear: to develop a comprehensive platform catering to the unique needs of newcomers and international students in the Comox Valley. Armed with HTML, CSS, JavaScript, and WordPress expertise, I embarked on the journey of crafting the entire project from scratch. Research emerged as a cornerstone during this phase, guiding strategic decisions and ensuring alignment with the specific requirements and challenges faced by the target audience.
+- In the initial phases of the Valley Life project, my primary aim was crystal clear: to develop a comprehensive platform catering to the unique needs of newcomers and international students in the Comox Valley. Armed with HTML, CSS, JavaScript, and WordPress expertise, I crafted the entire project from scratch. Research emerged as a cornerstone during this phase, guiding strategic decisions and ensuring alignment with the specific requirements and challenges faced by the target audience.
 
 ### Mood Board:
 
-- To set the project's tone, I developed a mood board, gathering inspiration from the local environment, culture, and community. This step was essential as it infused authenticity into the project's visual identity. It was an enjoyable process, envisioning how the platform would reflect the unique essence of the Comox Valley. By blending elements inspired by the region's landscapes and traditions, I ensured that Valley Life resonated harmoniously with its surroundings, creating a captivating user experience.
+- I developed a mood board to set the project's tone, gathering inspiration from the local environment, culture, and community. This step was essential as it infused authenticity into the project's visual identity. It was an enjoyable process, envisioning how the platform would reflect the unique essence of the Comox Valley. By blending elements inspired by the region's landscapes and traditions, I ensured that Valley Life resonated harmoniously with its surroundings, creating a captivating user experience.
 
 - Img: aran_arora_mood-board.png
 
