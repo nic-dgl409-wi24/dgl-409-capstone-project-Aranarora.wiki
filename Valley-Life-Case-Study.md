@@ -4,15 +4,18 @@
 - In this project, I served as lead designer and product manager, overseeing tasks
 ranging from project management and UX analysis to design, lo-fi prototyping, and
 front-end development for the website.
-
+![Artboard-1@2x](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/c6e7083f-1c25-49d7-8a16-ee98b8a46b6e)
 ## Introduction:
 - Valley Life is a community platform to support newcomers and international
 students in the Comox Valley area. It aims to provide comprehensive resources,
 guidance, and connections to help individuals integrate seamlessly into the
 community.
+![aran_arora_Launch@2x](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/f4b130e0-cb3c-4265-ae4c-693dda1e29fd)
+
 
 ## Project Summary:
 - Valley Life offers detailed travel guides, information on support for international students, and assistance in finding suitable accommodation. Additionally, it provides comprehensive guides on healthcare services, hospitals, wellness activities, and local stores. The platform addresses challenges such as navigational difficulties, cultural integration, and newcomers’ difficulty accessing essential services.
+![aran_arora_logo](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/8edcf321-11ba-45d9-9391-6a87cea2ec25)
 
 ## The Challenge/Problem:
 - Newcomers to the Comox Valley face numerous challenges, including navigating
@@ -20,6 +23,7 @@ unfamiliar streets, understanding local customs, and accessing essential service
 The lack of guidance and support often leads to confidence erosion and cultural
 disconnection among newcomers. Valley Life sought to address these pain points
 by providing a centralized platform with tailored information and resources.
+![aran_arora_project_summary](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/a5f46fd6-5625-4e7a-951d-2449cfac8a23)
 
 
 ### User personas, stories, and journeys
@@ -37,6 +41,7 @@ by providing a centralized platform with tailored information and resources.
 
 ## Tech Stack:
 - The entire Valley Life platform, including the front end, was developed using WordPress and its associated plugins. The WordPress Block Theme plugin created custom block-based layouts and designs, providing flexibility and control over the platform's appearance and functionality. Development and customization were done using VS Code, with all code managed and version-controlled using GitHub.
+![aran_arora_tech_stack](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-Aranarora/assets/113142733/98ae1850-3514-464f-9d34-41e84f4bc425)
 
 ## Planning and Conceptualization
 - The project’s inception involved thorough research to comprehend the requirements of newcomers and international students settling in the Comox Valley. Using Adobe XD, I crafted mood boards, wireframes, and sitemaps to visualize the layout and flow of the platform. Leveraging the block editor of the WordPress Block Theme, these prototypes guided the design and structure of the website. The WordPress ecosystem provided a conducive environment for swift prototyping and iterative refinement, fostering seamless collaboration and integration of feedback from potential users.
